@@ -1,0 +1,54 @@
+:root {
+  color-scheme: light dark;
+  --text: light-dark(#1c1c1a, #ecebe6);
+  --muted: light-dark(#62625c, #a3a29a);
+  --background: light-dark(#fafaf8, #171716);
+  --line: light-dark(#dddcd5, #363632);
+  --selected: light-dark(#e6eee9, #24332c);
+  --warning: light-dark(#8a4b00, #f0b465);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font: 16px/1.5 system-ui, sans-serif;
+}
+
+main { max-width: 1100px; margin: 0 auto; padding: 32px 16px; }
+h1 { margin: 0; font-size: 1.5rem; }
+h2 { margin: 24px 0 8px; font-size: 1rem; }
+.muted { color: var(--muted); font-size: 0.875rem; }
+.warning { color: var(--warning); }
+.columns { display: grid; gap: 32px; }
+.questions { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+
+.questions button {
+  display: grid;
+  gap: 4px;
+  width: 100%;
+  padding: 12px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.questions button:hover, .questions button[aria-pressed="true"] { background: var(--selected); }
+.questions button:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+.reply { font-size: 1.125rem; }
+dt { color: var(--muted); font-size: 0.875rem; }
+dd { margin: 0 0 12px; overflow-wrap: anywhere; }
+
+/* On a phone the draft sits above the long list so it is visible after a tap. */
+.draft { order: -1; position: sticky; top: 0; max-height: 60vh; overflow: auto; background: var(--background); }
+
+@media (min-width: 800px) {
+  .columns { grid-template-columns: 1fr 1fr; align-items: start; }
+  .draft { order: 0; top: 16px; max-height: none; }
+}

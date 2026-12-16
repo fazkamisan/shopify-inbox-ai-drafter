@@ -4,5 +4,9 @@ CLAUDE.md
 AI_CONTEXT.md
 .ai-session/
 output/
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
 __pycache__/
 .DS_Store
