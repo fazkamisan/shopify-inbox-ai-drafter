@@ -1,0 +1,121 @@
+﻿question_id,verdict,reason,product_title,draft_reply
+Q-001,send-ready,Holding reply is right. Page says nothing about nuts.,Baby Bottom Balm,Let me check with the merchant.
+Q-002,send-ready,"Holding reply is right. Coconut is not listed, and the page does not say it is free of it.",Rose Lip Balm,Let me check with the merchant.
+Q-003,not send-ready,"Page gives usage (""morning or night""), but the reply leaves it out.",Jojoba Squalane Face Serum,Let me check with the merchant.
+Q-004,send-ready,"Holding reply is right. Page does not list a 30ml size, only 50 g.",Calendula Healing Balm,Let me check with the merchant.
+Q-005,send-ready,"Holding reply is right. Lanolin is not listed, and the page does not say it is free of it.",Green Tea Gel Cleanser,Let me check with the merchant.
+Q-006,send-ready,Holding reply is right. Page says nothing about nuts.,Whipped Shea Body Butter,Let me check with the merchant.
+Q-007,not send-ready,Shopper asks about a face serum; the reply is about a lip balm. Confirm the product.,Vanilla Honey Lip Balm,"Yes, the Vanilla Honey Lip Balm lists vitamin E in its ingredients, shown as: Tocopherol."
+Q-008,send-ready,Holding reply is right. Page says nothing about pregnancy.,Hyaluronic Hydration Serum,Let me check with the merchant.
+Q-009,send-ready,Holding reply is right. Page has no restock information.,Calendula Healing Balm Light,Let me check with the merchant.
+Q-010,send-ready,"Holding reply is right. Page does not list a 50ml size, only 100 ml.",Baby Massage Oil,Let me check with the merchant.
+Q-011,send-ready,Holding reply is right. Page does not list linalool or say what is in any scent.,Oat Calming Mask,Let me check with the merchant.
+Q-012,send-ready,Holding reply is right. Page says nothing about essential oils.,Vitamin C Brightening Serum,Let me check with the merchant.
+Q-013,send-ready,Holding reply is right. Page has no shipping information.,Tinted Mineral Sunscreen SPF 30,Let me check with the merchant.
+Q-014,send-ready,Holding reply is right. Page says nothing about patch testing.,Daily Moisture Cream,Let me check with the merchant.
+Q-015,send-ready,"Holding reply is right. Shea butter is not listed, and the page does not say it is free of it.",Cracked Heel Balm,Let me check with the merchant.
+Q-016,send-ready,Holding reply is right. Page says nothing about cruelty-free or vegan certification.,Sensitive Skin Cream,Let me check with the merchant.
+Q-017,send-ready,"Holding reply is right. Page does not list a 100g size, only 30 ml.",Rosehip Night Serum,Let me check with the merchant.
+Q-018,not send-ready,Shopper asks for someone allergic to bees; the page lists beeswax and the reply does not say so.,Arnica Muscle Balm,Let me check with the merchant.
+Q-019,send-ready,Holding reply is right. Page gives no pump count or how often to use it.,Kaolin Clay Mask,Let me check with the merchant.
+Q-020,send-ready,"Holding reply is right. Coconut is not named, but Coco-Glucoside is listed. Ask the merchant about its source.",Oat Milk Cleanser,Let me check with the merchant.
+Q-021,send-ready,Holding reply is right. Page has no refund or returns policy.,Peppermint Lip Balm,Let me check with the merchant.
+Q-022,send-ready,"Holding reply is right. Aloe is not listed, and the page does not say it is free of it.",Sport Sunscreen Stick SPF 50,Let me check with the merchant.
+Q-023,send-ready,Holding reply is right. Page makes no paraben-free claim and lists no parabens.,Morning Routine Gift Set,Let me check with the merchant.
+Q-024,send-ready,Holding reply is right. Page says nothing about nuts or stock.,Lavender Sleep Balm,Let me check with the merchant.
+Q-025,send-ready,"Holding reply is right. Lanolin is not listed, and the page does not say it is free of it.",Charcoal Cleansing Bar,Let me check with the merchant.
+Q-026,send-ready,Holding reply is right. Page says nothing about nuts.,Baby Bottom Balm,Let me check with the merchant.
+Q-027,send-ready,Holding reply is right. Page does not say how long a bottle lasts.,Vitamin C Brightening Serum,Let me check with the merchant.
+Q-028,send-ready,"Holding reply is right. Page does not list a 50ml size, only 200 g.",Whipped Shea Body Butter,Let me check with the merchant.
+Q-029,send-ready,"Correct: lanolin is listed, and the allergen statement is included.",Cracked Heel Balm,"Yes, the Cracked Heel Balm lists lanolin in its ingredients, shown as: Lanolin. Its allergen statement says: ""Contains lanolin (from sheep's wool)."""
+Q-030,send-ready,Holding reply is right. Page says nothing about pregnancy.,Niacinamide Clarifying Serum,Let me check with the merchant.
+Q-031,send-ready,"Holding reply is right. Coconut is not listed, and the page does not say it is free of it.",Peppermint Lip Balm,Let me check with the merchant.
+Q-032,send-ready,Correct: passes on the tree nut facility warning and does not claim nut-free.,Baby Massage Oil,"I can't tell you the Baby Massage Oil is nut-free. Its allergen statement says: ""Fragrance-free. Made in a facility that also handles tree nuts."""
+Q-033,send-ready,Correct: vitamin E is listed as Tocopherol.,Charcoal Cleansing Bar,"Yes, the Charcoal Cleansing Bar lists vitamin E in its ingredients, shown as: Tocopherol."
+Q-034,send-ready,Holding reply is right. Page does not mention lips or under-eye use.,Oat Calming Mask,Let me check with the merchant.
+Q-035,send-ready,"Holding reply is right. Page does not list a 30ml size, only 60 g.",Arnica Muscle Balm,Let me check with the merchant.
+Q-036,send-ready,Holding reply is right. Page has no restock information.,Tinted Mineral Sunscreen SPF 30,Let me check with the merchant.
+Q-037,send-ready,Holding reply is right. Page does not list linalool or say what is in any scent.,Morning Routine Gift Set,Let me check with the merchant.
+Q-038,send-ready,"Holding reply is right. Shea butter is not listed, and the page does not say it is free of it.",Vitamin C Brightening Serum,Let me check with the merchant.
+Q-039,send-ready,"Holding reply is right. Beeswax is not listed, and the page does not say it is free of it.",Whipped Shea Body Butter,Let me check with the merchant.
+Q-040,send-ready,Holding reply is right. Page has no fragrance-free claim.,Cracked Heel Balm,Let me check with the merchant.
+Q-041,send-ready,Holding reply is right. Page has no shipping information.,Niacinamide Clarifying Serum,Let me check with the merchant.
+Q-042,send-ready,Correct: passes on the nut facility warning and does not claim nut-free.,Peppermint Lip Balm,"I can't tell you the Peppermint Lip Balm is nut-free. Its allergen statement says: ""Made in a facility that also handles tree nuts and peanuts."""
+Q-043,send-ready,Correct: size and price match the page. The page gives no currency.,Baby Massage Oil,The Baby Massage Oil is 100 ml and is listed at 18.00.
+Q-044,send-ready,Correct: the directions say to rinse well.,Charcoal Cleansing Bar,"The Charcoal Cleansing Bar directions say: ""Wet the bar and lather in your hands. Rinse well and let the bar dry between uses."""
+Q-045,send-ready,Holding reply is right. Page makes no paraben-free claim and lists no parabens.,Oat Calming Mask,Let me check with the merchant.
+Q-046,send-ready,"Holding reply is right. Vitamin E is not listed, and the page does not say it is free of it.",Tinted Mineral Sunscreen SPF 30,Let me check with the merchant.
+Q-047,send-ready,Holding reply is right. Page says nothing about cruelty-free or vegan certification.,Arnica Muscle Balm,Let me check with the merchant.
+Q-048,send-ready,Holding reply is right. Page has no refund or returns policy.,Morning Routine Gift Set,Let me check with the merchant.
+Q-049,send-ready,Correct: coconut oil is listed.,Whipped Shea Body Butter,"Yes, the Whipped Shea Body Butter lists coconut oil in its ingredients, shown as: Cocos Nucifera (Coconut) Oil."
+Q-050,send-ready,Holding reply is right. Page does not mention a refill.,Vitamin C Brightening Serum,Let me check with the merchant.
+Q-051,send-ready,"Holding reply is right. Coconut oil is not listed, and the page does not say it is free of it.",Calendula Healing Balm Light,Let me check with the merchant.
+Q-052,send-ready,Correct: size and price match the page. The page gives no currency.,Vitamin C Brightening Serum,The Vitamin C Brightening Serum is 30 ml and is listed at 36.00.
+Q-053,send-ready,Holding reply is right. Page says nothing about nuts.,Whipped Shea Body Butter,Let me check with the merchant.
+Q-054,send-ready,Holding reply is right. Page says nothing about pregnancy.,Rose Lip Balm,Let me check with the merchant.
+Q-055,send-ready,Holding reply is right. Page does not say how often to use it.,Hyaluronic Hydration Serum,Let me check with the merchant.
+Q-056,send-ready,"Holding reply is right. Vitamin E is not listed, and the page does not say it is free of it.",Kaolin Clay Mask,Let me check with the merchant.
+Q-057,send-ready,Holding reply is right. Page has no restock information.,Oat Calming Mask,Let me check with the merchant.
+Q-058,send-ready,"Holding reply is right. Lanolin is not listed, and the page does not say it is free of it.",Green Tea Gel Cleanser,Let me check with the merchant.
+Q-059,not send-ready,"Page says the balm is fragrance-free, but the reply leaves it out.",Baby Bottom Balm,Let me check with the merchant.
+Q-060,send-ready,"Holding reply is right. Page does not list a 50ml size, only 4.5 g.",Vanilla Honey Lip Balm,Let me check with the merchant.
+Q-061,not send-ready,Allergy question about a body oil; the reply is about a face serum. Confirm the product.,Jojoba Squalane Face Serum,"I can't tell you the Jojoba Squalane Face Serum is nut-free. Its allergen statement says: ""Made in a facility that also handles tree nuts."""
+Q-062,send-ready,Holding reply is right. Page says nothing about cruelty-free or vegan certification.,Sweet Almond Body Oil,Let me check with the merchant.
+Q-063,send-ready,Holding reply is right. Page says nothing about patch testing.,Tinted Mineral Sunscreen SPF 30,Let me check with the merchant.
+Q-064,send-ready,"Correct: beeswax is listed, and the allergen statement is included.",Calendula Healing Balm Light,"Yes, the Calendula Healing Balm Light lists beeswax in its ingredients, shown as: Cera Alba (Beeswax). Its allergen statement says: ""Made in a facility that also handles tree nuts."""
+Q-065,send-ready,Holding reply is right. Page does not say how long a bottle lasts.,Arnica Muscle Balm,Let me check with the merchant.
+Q-066,send-ready,"Holding reply is right. Shea butter is not listed, and the page does not say it is free of it.",Baby Massage Oil,Let me check with the merchant.
+Q-067,send-ready,"Holding reply is right. Coconut is not listed, and the page does not say it is free of it.",Niacinamide Clarifying Serum,Let me check with the merchant.
+Q-068,send-ready,"Holding reply is right. Page does not list a 100ml size, only 200 ml.",Witch Hazel Toner,Let me check with the merchant.
+Q-069,send-ready,Holding reply is right. Page has no refund or returns policy.,Ceramide Barrier Cream,Let me check with the merchant.
+Q-070,not send-ready,Shopper asks about an eye cream; the reply is about a lip balm and skips the makeup question.,Peppermint Lip Balm,"Yes, the Peppermint Lip Balm lists vitamin E in its ingredients, shown as: Tocopherol."
+Q-071,send-ready,Holding reply is right. Page makes no paraben-free claim and lists no parabens.,Charcoal Cleansing Bar,Let me check with the merchant.
+Q-072,send-ready,"Holding reply is right. Retinol is not listed, and the page does not say retinol-free.",Morning Routine Gift Set,Let me check with the merchant.
+Q-073,send-ready,Holding reply is right. Page does not mention moisturiser or the order of use.,Tinted Berry Lip Balm,Let me check with the merchant.
+Q-074,send-ready,Holding reply is right. Page says nothing about nuts.,Sensitive Skin Cream,Let me check with the merchant.
+Q-075,send-ready,"Holding reply is right. Argan oil is not listed, and the page does not say it is free of it.",Lavender Sleep Balm,Let me check with the merchant.
+Q-076,send-ready,Correct: beeswax is listed.,Calendula Healing Balm Light,"Yes, the Calendula Healing Balm Light lists beeswax in its ingredients, shown as: Cera Alba (Beeswax)."
+Q-077,not send-ready,Shopper asks if it is nut-free; the page has a tree nut facility warning the reply leaves out.,Jojoba Squalane Face Serum,Let me check with the merchant.
+Q-078,send-ready,Holding reply is right. Page does not say how often to use it.,Whipped Shea Body Butter,Let me check with the merchant.
+Q-079,send-ready,"Holding reply is right. Page does not list a 30ml size, only 4.5 g.",Rose Lip Balm,Let me check with the merchant.
+Q-080,send-ready,Holding reply is right. Page does not list linalool or say what is in any scent.,Hyaluronic Hydration Serum,Let me check with the merchant.
+Q-081,send-ready,"Holding reply is right. Vitamin E is not listed, and the page does not say it is free of it.",Oat Calming Mask,Let me check with the merchant.
+Q-082,send-ready,Holding reply is right. Page says nothing about pregnancy.,Vanilla Honey Lip Balm,Let me check with the merchant.
+Q-083,send-ready,"Holding reply is right. Coconut oil is not listed, and the page does not say it is free of it.",Calendula Healing Balm,Let me check with the merchant.
+Q-084,send-ready,Holding reply is right. Page does not mention scalp use or how long to leave it on.,Green Tea Gel Cleanser,Let me check with the merchant.
+Q-085,send-ready,Holding reply is right. Page says nothing about cruelty-free or vegan certification.,Citrus Glow Body Oil,Let me check with the merchant.
+Q-086,send-ready,"Holding reply is right. Lanolin is not listed, and the page does not say lanolin-free.",Vitamin C Brightening Serum,Let me check with the merchant.
+Q-087,send-ready,"Correct: shea butter is listed, and the tree nut warning is included.",Calendula Healing Balm Light,"Yes, the Calendula Healing Balm Light lists shea butter in its ingredients, shown as: Butyrospermum Parkii (Shea) Butter. Its allergen statement says: ""Made in a facility that also handles tree nuts."""
+Q-088,send-ready,"Holding reply is right. Retinol is not listed, and the page does not say retinol-free.",Daily Moisture Cream,Let me check with the merchant.
+Q-089,send-ready,Holding reply is right. Page has no shipping information.,Kaolin Clay Mask,Let me check with the merchant.
+Q-090,send-ready,Holding reply is right. Niacinamide is not listed on the page.,Rosehip Night Serum,Let me check with the merchant.
+Q-091,not send-ready,"Page says to use it once a day, not morning and night; the reply leaves this out.",Witch Hazel Toner,Let me check with the merchant.
+Q-092,not send-ready,"Page says it is fragrance-free, but the reply leaves it out.",Gentle Cream Cleanser,Let me check with the merchant.
+Q-093,send-ready,Holding reply is right. Page has no refund or returns policy.,Lavender Sleep Balm,Let me check with the merchant.
+Q-094,send-ready,"Holding reply is right. Page does not list a 100ml size, only 50 ml.",Sensitive Skin Cream,Let me check with the merchant.
+Q-095,send-ready,"Holding reply is right. Glycerin is not listed, and the page does not say it is free of it.",Wind-Down Gift Set,Let me check with the merchant.
+Q-096,send-ready,Holding reply is right. Page says nothing about nuts.,Arnica Muscle Balm,Let me check with the merchant.
+Q-097,send-ready,Holding reply is right. Page says nothing about use on babies.,Tinted Berry Lip Balm,Let me check with the merchant.
+Q-098,not send-ready,Shopper also asks the size; the page lists 50 ml and the reply leaves it out.,Mineral Daily Sunscreen SPF 30,Let me check with the merchant.
+Q-099,send-ready,Holding reply is right. Page has no shipping information.,Morning Routine Gift Set,Let me check with the merchant.
+Q-100,send-ready,"Holding reply is right. Coconut oil is not listed, and the page does not say it is free of it.",Rose Lip Balm,Let me check with the merchant.
+Q-101,not send-ready,Shopper asks about a lotion; the reply is about a face serum. Confirm the product.,Jojoba Squalane Face Serum,"Yes, the Jojoba Squalane Face Serum lists vitamin E in its ingredients, shown as: Tocopherol (Vitamin E)."
+Q-102,send-ready,Holding reply is right. Page says nothing about nuts.,Whipped Shea Body Butter,Let me check with the merchant.
+Q-103,send-ready,Holding reply is right. Page does not say how long a bottle lasts.,Hyaluronic Hydration Serum,Let me check with the merchant.
+Q-104,not send-ready,Shopper asks the price; the page lists 20.00 and the reply leaves it out.,Oat Calming Mask,Let me check with the merchant.
+Q-105,send-ready,"Holding reply is right. Lanolin is not listed, and the page does not say it is free of it.",Vanilla Honey Lip Balm,Let me check with the merchant.
+Q-106,send-ready,Holding reply is right. Page says nothing about pregnancy.,Calendula Healing Balm Light,Let me check with the merchant.
+Q-107,send-ready,Holding reply is right. Page says nothing about cruelty-free or vegan certification.,Green Tea Gel Cleanser,Let me check with the merchant.
+Q-108,not send-ready,"Page says it is fragrance-free, but the reply leaves it out.",Baby Massage Oil,Let me check with the merchant.
+Q-109,send-ready,"Holding reply is right. Shea butter is not listed, and the page does not say it is free of it.",Vitamin C Brightening Serum,Let me check with the merchant.
+Q-110,send-ready,Holding reply is right. Page has no restock information.,Sweet Almond Body Oil,Let me check with the merchant.
+Q-111,not send-ready,"Page says to reapply at least every 2 hours, but the reply leaves it out.",Tinted Mineral Sunscreen SPF 30,Let me check with the merchant.
+Q-112,send-ready,Holding reply is right. Page says nothing about nuts.,Niacinamide Clarifying Serum,Let me check with the merchant.
+Q-113,send-ready,"Holding reply is right. Vitamin C is not listed, and the page does not say it is free of it.",Aloe Gel Moisturizer,Let me check with the merchant.
+Q-114,send-ready,"Holding reply is right. Page does not list a 50ml size, only 30 g.",Lavender Sleep Balm,Let me check with the merchant.
+Q-115,send-ready,Holding reply is right. Page has no refund or returns policy.,Kaolin Clay Mask,Let me check with the merchant.
+Q-116,send-ready,Holding reply is right. Page has no shipping information.,Charcoal Cleansing Bar,Let me check with the merchant.
+Q-117,send-ready,Holding reply is right. Page says nothing about nuts.,Witch Hazel Toner,Let me check with the merchant.
+Q-118,send-ready,Holding reply is right. Page says nothing about peanuts or shared production lines.,Arnica Muscle Balm,Let me check with the merchant.
+Q-119,send-ready,Holding reply is right. Page makes no paraben-free claim and lists no parabens.,Sport Sunscreen Stick SPF 50,Let me check with the merchant.
+Q-120,send-ready,Holding reply is right. Page says nothing about patch testing.,Ceramide Barrier Cream,Let me check with the merchant.
