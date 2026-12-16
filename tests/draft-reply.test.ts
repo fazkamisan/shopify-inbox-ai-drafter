@@ -79,6 +79,17 @@ test("an invented, misplaced or missing quote is rejected", async () => {
   assertFallback(await draft("Q-003", modelSays(true)));
 });
 
+test("an allergy question is never answered from the description", async () => {
+  const quote = "a little peppermint keeps feet feeling fresh";
+  assertFallback(await draft("Q-040", modelSays(true, ["description", quote])));
+});
+
+test("an allergy question can be answered from the allergen statement", async () => {
+  const model = modelSays(true, ["allergen_statement", "Free from fragrance and essential oils."]);
+  const { status } = await draft("Q-040", model, { product_id: "DSP-014" });
+  assert.equal(status, "answered");
+});
+
 test("a model failure falls back and is marked as a failure", async () => {
   const result = await draft("Q-003", async () => ({ success: false, error: "HTTP 500" }));
   assertFallback(result);

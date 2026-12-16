@@ -5,7 +5,8 @@ import type { ModelResult, ProductPage } from "./types";
 
 const API_URL = "https://openrouter.ai/api/v1/chat/completions";
 const API_TIMEOUT_MS = 60_000;
-const MAX_TOKENS = 2000;
+// Roomy because the model "thinks" before answering, and that counts towards the limit.
+const MAX_TOKENS = 8000;
 
 const PROMPT = `You check whether ONE product page answers ONE shopper question.
 You do not write replies. You only point at text on the page.

@@ -1,7 +1,7 @@
 /** Settings you may want to change. */
 
 export const FALLBACK_REPLY = "Let me check with the merchant.";
-export const MODEL = "anthropic/claude-sonnet-5.5";
+export const MODEL = "nvidia/nemotron-3.5-super-vl:free";
 
 const ALMOND = ["prunus amygdalus dulcis", "almond"];
 const COCONUT = ["cocos nucifera"];

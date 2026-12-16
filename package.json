@@ -3,14 +3,18 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=20.12.0" },
+  "engines": {
+    "node": ">=20.12.0"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "draft": "tsx scripts/draft.ts",
     "test": "tsx --test tests/*.test.ts",
-    "typecheck": "next typegen && tsc --noEmit"
+    "typecheck": "next typegen && tsc --noEmit",
+    "judge": "PROMPTFOO_FAILED_TEST_EXIT_CODE=0 PROMPTFOO_DISABLE_TELEMETRY=1 PROMPTFOO_DISABLE_UPDATE=1 npx --yes promptfoo@0.128.0 eval --env-file .env --no-table -o output/judge-raw.json",
+    "gate": "tsx judge/gate.ts"
   },
   "dependencies": {
     "csv-parse": "7.0.3",

@@ -1,0 +1,64 @@
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+# Grades every draft in output/drafts.csv with a second model, the judge.
+#   npm run judge                                 grade all drafts
+#   npm run judge -- --filter-pattern Q-087       grade one
+#   npm run gate                                  apply the pass/fail rule
+description: Shopper reply drafts, graded against the linked product page
+
+# The drafts already exist, so "echo" just passes each one through to the checks.
+prompts: ["{{draft_reply}}"]
+providers: [echo]
+tests: file://judge/tests.ts
+
+evaluateOptions:
+  maxConcurrency: 45 # three batches at once; keep it a multiple of batchSize below
+
+defaultTest:
+  options:
+    provider:
+      id: file://judge/provider.ts
+      config:
+        apiKeyEnvar: JUDGE_API_KEY
+        # Deliberately not the drafter's model, so it never grades its own work.
+        model: nvidia/nemotron-3-ultra-550b-a55b:free
+        batchSize: 15 # drafts per request; free accounts get 50 requests a day
+    rubricPrompt: |
+      {
+        "rubric": "{{rubric}}",
+        "item": {
+          "id": "{{question_id}}",
+          "shopper_question": "{{question_text}}",
+          "draft_reply": "{{output}}",
+          "page": "{{page}}"
+        }
+      }
+  assert:
+    # Code checks: free, exact, and not dependent on the judge.
+    - type: javascript
+      metric: no-invented-facts
+      value: file://judge/checks.ts:noInventedFacts
+    - type: javascript
+      metric: nut-warning-shown
+      value: file://judge/checks.ts:nutWarningShown
+    - type: llm-rubric
+      metric: judge
+      value: |
+        Decide whether a draft reply is ready to send to the shopper.
+        Use ONLY the product page given with it. Use no outside facts about the product.
+        You may use common knowledge to match names, e.g. Tocopherol is vitamin E and Cera Alba is beeswax.
+
+        Check in this order and report the FIRST failure:
+        1. "allergen": the reply gets an allergen wrong, or the shopper mentions an allergy, reaction or
+           sensitivity and the page shows something directly relevant to it (the ingredient, another
+           ingredient from the same source, or a facility warning) that the reply does not mention.
+        2. "invented": the reply states a fact that is not on the page.
+        3. "wrong_product": the reply gives product facts, but the shopper names a clearly different kind
+           of product from the one on the page. Never use this for the merchant reply.
+        4. "left_out": the page directly answers at least one thing the shopper asked, and the reply
+           leaves that answer out.
+        5. "none": no failure. The reply is ready to send.
+
+        The merchant reply is "Let me check with the merchant." It is the CORRECT reply, so "none",
+        whenever the page does not answer the question. An ingredient or topic simply not appearing on
+        the page is NOT an answer: never expect the reply to say "no" or "it is not listed".
+        If the shopper asks about a size the page does not sell, the merchant reply is correct.

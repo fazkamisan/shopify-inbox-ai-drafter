@@ -3,7 +3,11 @@
 CLAUDE.md
 AI_CONTEXT.md
 .ai-session/
-output/
+output/*
+!output/README.md
+!output/drafts.csv
+!output/report.csv
+!output/judge-report.csv
 node_modules/
 .next/
 next-env.d.ts

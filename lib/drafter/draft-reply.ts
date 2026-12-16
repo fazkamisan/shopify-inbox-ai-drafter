@@ -134,6 +134,12 @@ async function draftFromModel(question: Question, page: ProductPage, askModel: A
     fields.add(field);
   }
 
+  // Marketing copy or directions can't settle an allergy question; only the allergen statement can.
+  const onlyAllergenStatement = [...fields].every((field) => field === "allergen_statement");
+  if (question.question_category === "allergen" && !onlyAllergenStatement) {
+    return fallback("allergy question, and the allergen statement does not settle it");
+  }
+
   // Show whole fields, not the model's clipping, so a caution is never cut off.
   const sentences: string[] = [];
   if (fields.has("size") && fields.has("price")) {
